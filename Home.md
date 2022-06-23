@@ -10,11 +10,11 @@
 
 <br/>
 
-2.  [Communication pattern](./Communication_pattern#Communication-pattern)
+2.  [Communication pattern](./Communication-pattern#Communication-pattern)
 
--  [Communication Paradigm](./Communication_pattern#Communication-Paradigm)
--  [Protocol](./Communication_pattern#Protocol)
--  [Connection establishment in MQTT](./Communication_pattern#Connection-establishment-in-MQTT)
+-  [Communication Paradigm](./Communication-pattern#Communication-Paradigm)
+-  [Protocol](./Communication-pattern#Protocol)
+-  [Connection establishment in MQTT](./Communication-pattern#Connection-establishment-in-MQTT)
 
 <br/>
 
@@ -27,23 +27,23 @@
 
 <br/>
 
-4.  [IoT Nodes preparation](./IoT_Nodes)
+4.  [IoT Nodes preparation](./IoT-Nodes)
 
--  [ESP Home](./IoT_Nodes#ESP-Home)
--  [Challenges](./IoT_Nodes#Challenges)
--  [ESP Home Interface](./IoT_Nodes#ESP-Home-Interface)
--  [Programming the Node](./IoT_Nodes#Programming-the-Node)
+-  [ESP Home](./IoT-Nodes#ESP-Home)
+-  [Challenges](./IoT-Nodes#Challenges)
+-  [ESP Home Interface](./IoT-Nodes#ESP-Home-Interface)
+-  [Programming the Node](./IoT-Nodes#Programming-the-Node)
 
 
 <br/>
 
-5.  [Bootstrapping and Onboarding](./Bootstrapping_and_Onboarding#Bootstrapping-and-Onboarding)
+5.  [Bootstrapping and Onboarding](./Bootstrapping-and-Onboarding#Bootstrapping-and-Onboarding)
 
--  [Installing Platform on Raspberry PI](./Bootstrapping_and_Onboarding#Installing-Home-Assistant-Operating-System-on-Raspberry-PI)
--  [Configuring the Home Assistant](./Bootstrapping_and_Onboarding#Configuring-the-Home-Assistant)
--  [Configuring Gateway](./Bootstrapping_and_Onboarding#Configuring-Gateway)
--  [Mosquitto broker](./Bootstrapping_and_Onboarding#Home-Assistant-Add-on-Mosquitto-broker)
--  [Configuring camera to home assistant](./Bootstrapping_and_Onboarding#Configuring-camera-to-home-assistant-OS:)
+-  [Installing Platform on Raspberry PI](./Bootstrapping-and-Onboarding#Installing-Home-Assistant-Operating-System-on-Raspberry-PI)
+-  [Configuring the Home Assistant](./Bootstrapping-and-Onboarding#Configuring-the-Home-Assistant)
+-  [Configuring Gateway](./Bootstrapping-and-Onboarding#Configuring-Gateway)
+-  [Mosquitto broker](./Bootstrapping-and-Onboarding#Home-Assistant-Add-on-Mosquitto-broker)
+-  [Configuring camera to home assistant](./Bootstrapping-and-Onboarding#Configuring-camera-to-home-assistant-OS:)
 
 
 <br/>
